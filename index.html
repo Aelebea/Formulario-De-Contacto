@@ -1,0 +1,86 @@
+<!--mi chuletilla: 
+
+Input: Campo de entrada, control de formulario, entrada de datos, casillero, caja de texto.
+
+Label: Etiqueta, descripción de campo, título de entrada.
+
+-
+
+<label> es el texto que tú lees en la pantalla.
+
+<input> es el hueco blanco donde escribes.-->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>formularios</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="titulo">
+      <h1>Formulario de Consulta</h1>
+    </div>
+
+    <!--Le dice al ordenador: "Prepara un paquete con todo lo que escriban aquí dentro. Cuando lo envíen, mándalo a la página recibido.html (action) y envía los datos pegándolos en la barra de direcciones de arriba del navegador (method="GET")-->
+    <form action="recibido.html" method="GET">
+      <div>
+        <!--Muestra en la pantalla la palabra "Nombre:". El trocito que dice for="nombre" sirve para conectar este texto con el hueco que viene justo después.-->
+        <label for="nombre">Nombre:</label>
+        <input type="text" name="nombre" id="nombre" placeholder="nombre" />
+      </div>
+
+      <br />
+
+      <div>
+        <label for="apellido">Apellido:</label>
+        <input type="text" name="apellido" id="apellido" required />
+      </div>
+
+      <br />
+
+      <div>
+        <label for="edad">Edad:</label>
+        <input
+          type="number"
+          id="edad"
+          name="edad"
+          min="18"
+          max="120"
+          placeholder="Mínimo 18, máximo 120"
+        />
+      </div>
+
+      <br />
+
+      <div>
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" required />
+      </div>
+
+      <br />
+
+      <div>
+        <label for="fecha">Fecha:</label>
+        <input type="date" name="fecha" id="fecha" />
+      </div>
+      <br />
+
+      <div>
+        <label for="asunto">Asunto:</label>
+        <input type="text" id="asunto" name="asunto" required />
+      </div>
+      <br />
+
+      <div>
+        <label for="comentario">Comentario:</label>
+        <textarea name="comentario" id="comentario" maxlength="150"></textarea>
+      </div>
+      <br />
+
+      <button type="submit">Enviar consulta</button>
+    </form>
+  </body>
+</html>

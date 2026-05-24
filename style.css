@@ -1,0 +1,102 @@
+/* =========================================
+   1. EL FONDO DE LA PANTALLA Y CENTRADO
+   ========================================= */
+body {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+    url("https://images.unsplash.com/photo-1605106702842-01a887a31122?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  /* Con esto centramos el formulario en el medio exacto de la pantalla */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px; /* Deja un poco de aire por arriba */
+}
+
+/* El título que va encima del formulario */
+
+.titulo {
+  color: rgb(255, 255, 255); /* Título marrón a juego con la caja */
+  margin-bottom: 20px;
+  width: 100%; /* Le decimos que intente ocupar todo el ancho... */
+  max-width: 800px; /* ...pero le ponemos el mismo tope que al formulario */
+  text-align: left;
+  font-size: 20px;
+}
+
+/* =========================================
+   2. LA TARJETA DEL FORMULARIO (El sobre)
+   ========================================= */
+form {
+  display: flex;
+  flex-direction: column; /* Pone las preguntas en lista hacia abajo */
+  background-color: rgba(114, 135, 255, 0.9); /* Marrón oscuro */
+  padding: 30px; /* Un poco más de espacio por dentro para que respire */
+  color: white; /* Letras blancas para que destaquen en el marrón */
+
+  min-width: 300px; /* Dejamos este igual para que en el móvil se siga viendo bien */
+  max-width: 800px; /* ¡AQUÍ ESTÁ LA MAGIA! Lo cambiamos de 450 a 800 */
+  width: 100%; /* Este truquito nuevo le dice: "Intenta ocupar todo el espacio que te dejen hasta llegar a tu máximo" */
+
+  border-radius: 15px; /* Esquinas redonditas */
+  box-shadow: 15px 15px 15px rgba(12, 27, 101, 0.475); /* La sombra 3D azulada */
+  box-sizing: border-box; /* Evita que el padding deforme la caja */
+}
+
+/* =========================================
+   3. LOS CAJONES DE PREGUNTAS (Los div)
+   ========================================= */
+form div {
+  display: flex;
+  flex-direction: column; /* Pone el texto (label) encima de la caja (input) */
+  margin-bottom: 15px; /* Separación entre cada bloque de pregunta */
+}
+
+/* =========================================
+   4. LAS CAJAS EN BLANCO Y EL MENSAJE
+   ========================================= */
+input,
+textarea {
+  padding: 8px; /* Las hace un poquito más gorditas para escribir mejor */
+  border-radius: 5px; /* Esquinas ligeramente redondas */
+  border: none; /* Quitamos los bordes feos del navegador */
+  margin-top: 5px; /* Separamos la cajita de la palabra que tiene encima */
+  font-family: Arial, Helvetica, sans-serif; /* Misma letra que el resto */
+}
+
+/* Reglas especiales solo para la caja grande del mensaje */
+textarea {
+  height: 87px;
+  resize: vertical; /* Solo deja estirar la caja hacia abajo, no a los lados */
+}
+
+/* Qué pasa cuando haces clic dentro de una caja para escribir */
+input:focus,
+textarea:focus {
+  outline: 2px solid rgb(0, 251, 255); /* Se pone un borde verde brillante para saber dónde estás */
+}
+
+/* =========================================
+   5. EL BOTÓN
+   ========================================= */
+button {
+  background-color: rgb(0, 251, 255); /* Verde brillante */
+  color: darkgreen; /* Texto verde oscuro */
+  padding: 10px 20px; /* Lo hacemos un poco más grande */
+  border: none;
+  font-weight: bold; /* Letra en negrita */
+  font-size: 1rem;
+  border-radius: 8px; /* Esquinas redondas */
+  cursor: pointer; /* Sale la manita al pasar por encima */
+
+  align-self: center; /* ¡TRUCO! Esto centra el botón automáticamente */
+  margin-top: 15px; /* Lo separa de la última caja */
+}
+
+/* El efecto sorpresa al pasar el ratón */
+button:hover {
+  outline: 2px solid rgb(255, 255, 255); /* Le sale el borde rojo por fuera */
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.436); /* Le sale una sombra */
+}
